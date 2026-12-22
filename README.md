@@ -8,7 +8,7 @@ HTPC client built on a Lenovo ThinkCentre M910q Tiny, running Debian 13 with XFC
 
 | Component    | Model                                      |
 | ------------ | ------------------------------------------ |
-| System       | Lenovo ThinkCentre M791q Tiny              |
+| System       | Lenovo ThinkCentre M910q Tiny              |
 | CPU          | Intel Core i7-7700T                        |
 | Memory       | 16GB DDR4                                  |
 | Storage      | 128GB SATA SSD                             |
