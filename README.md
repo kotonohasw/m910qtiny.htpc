@@ -1,6 +1,8 @@
 # Lenovo ThinkCentre M910q Tiny HTPC Build
 
-HTPC client built on a Lenovo ThinkCentre M910q Tiny, running Debian 13 with XFCE (X11). It is connected to an offline smart TV over DisplayPort and plays media from a Plex server or from streaming services in a browser.
+A compact, low-power x86-based media client built using a Lenovo ThinkCentre M910q Tiny PC, running Debian 13 with the XFCE desktop and connected to an offline smart TV over DisplayPort.
+
+The goal of this project was to turn compact business-class hardware into a quiet and reliable HTPC. The smart TV is not connected to the network, so all media playback is handled by this machine, either through the Plex HTPC client or through streaming services in a browser.
 
 ---
 
