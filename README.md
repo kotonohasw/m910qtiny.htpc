@@ -4,6 +4,8 @@ A compact, low-power x86-based media client built using a Lenovo ThinkCentre M91
 
 The goal of this project was to turn compact business-class hardware into a quiet and reliable HTPC. The smart TV is not connected to the network, so all media playback is handled by this machine, either through the Plex HTPC client or through streaming services in a browser.
 
+This build replaces a previous Debian 12 installation running on a Lenovo ThinkCentre M710q Tiny. The system was rebuilt from scratch on Debian 13 and documented step by step, reusing the hardware components of the M710q.
+
 ---
 
 ## Hardware Specifications
